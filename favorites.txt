@@ -2,3 +2,8 @@ Favorite Foods:
 - Pizza
 - Biryani
 - Momos
+
+Favorite Movies:
+- Interstellar
+- Inception
+- The Dark Knight
